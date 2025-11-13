@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Linux Kernel Doc Linker",
+  "version": "1.0",
+  "description": "Finds Documentation/ paths in kernel docs and makes them clickable.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.kernel.org/doc/Documentation/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
